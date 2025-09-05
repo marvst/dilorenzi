@@ -1,0 +1,4 @@
+[ZoneTransfer]
+ZoneId=3
+ReferrerUrl=https://cloudconvert.com/
+HostUrl=https://eu-central.storage.cloudconvert.com/tasks/d6e24638-c9ed-4e76-a20a-abcee327fad4/logo.ico?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=cloudconvert-production%2F20250905%2Ffra%2Fs3%2Faws4_request&X-Amz-Date=20250905T185829Z&X-Amz-Expires=86400&X-Amz-Signature=81780930d3c3c5aaa56854ad60fec4dbc58f0071832c842f17b8e14d37a116c5&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22logo.ico%22&response-content-type=image%2Fvnd.microsoft.icon&x-id=GetObject

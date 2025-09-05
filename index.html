@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Di Lorenzi Contabilidade — Experiência. Compromisso. Valor.</title>
+    <meta name="description" content="Escritório contábil com mais de 50 anos de experiência. Assessoria contábil, fiscal, trabalhista e soluções para MEI, comércio, serviços e indústria em Lorena/SP." />
+    <meta name="theme-color" content="#0d6efd" />
+    <meta property="og:title" content="Di Lorenzi Contabilidade" />
+    <meta property="og:description" content="Contabilidade é a nossa paixão. Cuidamos da sua para você focar no seu negócio." />
+    <meta property="og:type" content="website" />
+
+    <!-- Bootstrap 5 -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <!-- Bootstrap Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+    />
+    <!-- Favicon -->
+    <link rel="icon" href="assets/logo.ico" type="image/x-icon">
+    <link rel="shortcut icon" href="assets/logo.ico" type="image/x-icon">
+
+    <style>
+      :root {
+        --brand: #0d6efd; /* primary */
+        --brand-2: #6c63ff; /* accent */
+      }
+      /* Smooth scrolling for anchor links */
+      html { scroll-behavior: smooth; }
+      /* Navbar */
+      .navbar-brand span { font-weight: 800; letter-spacing: 0.2px; }
+      .nav-link { font-weight: 500; }
+      .btn-whatsapp { background: #25d366; color: #fff; }
+      .btn-whatsapp:hover { background: #1eb85a; color: #fff; }
+
+      /* Hero */
+      .hero {
+        background: radial-gradient(1200px 600px at 10% -10%, rgba(13,110,253,.25), transparent),
+                    radial-gradient(1000px 600px at 90% 10%, rgba(108,99,255,.25), transparent),
+                    linear-gradient(180deg, #f8fbff 0%, #ffffff 60%);
+        padding-top: 7rem;
+        padding-bottom: 4rem;
+      }
+      .hero .badge { letter-spacing: .5px; }
+      .hero-illustration {
+        max-width: 520px;
+        width: 100%;
+        height: auto;
+        filter: drop-shadow(0 10px 30px rgba(13,110,253,.15));
+      }
+      
+      /* Mobile responsive adjustments */
+      @media (max-width: 768px) {
+        .hero-illustration {
+          max-width: 100%;
+          padding: 0 1rem;
+        }
+        .section-title {
+          text-align: center;
+        }
+        .section-subtitle {
+          text-align: center;
+        }
+      }
+
+      /* Section spacing */
+      section { padding: 4rem 0; }
+      .section-title { font-weight: 800; }
+      .section-subtitle { color: #6c757d; }
+
+      /* Cards */
+      .feature-card {
+        border: 1px solid rgba(13,110,253,.1);
+        transition: transform .25s ease, box-shadow .25s ease;
+      }
+      .feature-card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 10px 24px rgba(13,110,253,.12);
+      }
+
+      /* Chips */
+      .chip { border: 1px solid #e9ecef; border-radius: 999px; padding: .5rem .85rem; font-weight: 500; }
+
+      /* Footer */
+      footer { background: #0b1324; color: #dbe2f1; }
+      footer a { color: #dbe2f1; text-decoration: none; }
+      footer a:hover { color: #fff; }
+
+      /* Small tweaks */
+      .icon-xl { font-size: 2rem; }
+      .icon-2xl { font-size: 2.75rem; }
+    </style>
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="#top">
+          <!-- <i class="bi bi-calculator-fill text-primary me-2"></i> -->
+          <img src="assets/logo.webp" class="me-2" width="30" alt="">
+          <span>Di Lorenzi</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain" aria-controls="navMain" aria-expanded="false" aria-label="Alternar navegação">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMain">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+            <li class="nav-item"><a class="nav-link" href="#servicos">Serviços</a></li>
+            <li class="nav-item"><a class="nav-link" href="#solucoes">Soluções</a></li>
+            <li class="nav-item"><a class="nav-link" href="#setores">Setores</a></li>
+            <!-- <li class="nav-item ms-lg-2"><a class="btn btn-primary" href="#contato">Fale Conosco</a></li> -->
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <header id="top" class="hero">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-12 col-lg-6">
+            <span class="badge text-bg-primary-subtle text-primary mb-3">+50 anos de experiência</span>
+            <h1 class="display-5 fw-bold">DI LORENZI CONTABILIDADE</h1>
+            <p class="lead text-secondary mt-3">Cuidamos da contabilidade para você focar no crescimento. Assessoria completa: fiscal, trabalhista, contábil e tributária, com atendimento humano e preço justo.</p>
+            <div class="d-flex gap-2 flex-wrap mt-4">
+              <a class="btn btn-primary btn-lg" href="#servicos"><i class="bi bi-lightning-charge me-2"></i>Ver serviços</a>
+              <a class="btn btn-whatsapp btn-lg" href="http://wa.me/12996329972" target="_blank" rel="noopener"><i class="bi bi-whatsapp me-2"></i>Falar no WhatsApp</a>
+            </div>
+            <div class="d-flex gap-2 flex-wrap mt-4">
+              <span class="chip"><i class="bi bi-shield-check me-1"></i> Experiência</span>
+              <span class="chip"><i class="bi bi-graph-up-arrow me-1"></i> Compromisso</span>
+              <span class="chip"><i class="bi bi-people me-1"></i> Valor</span>
+            </div>
+          </div>
+          <div class="col-12 col-lg-6 text-center">
+            <img class="hero-illustration" src="assets/accountant.jpg" alt="Equipe de contabilidade analisando gráficos" />
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- SOBRE -->
+    <section id="sobre">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-6">
+            <h2 class="section-title">Sobre nós</h2>
+            <p class="section-subtitle">Mais de 50 anos de experiência e dedicação à contabilidade</p>
+            <br>
+            <p>Escritório Contábil Di Lorenzi Ltda., um dos mais conceituados escritórios de contabilidade de Lorena e região. Pessoa Jurídica constituída em 1989, pelos irmãos Di Lorenzi, que já atuavam no ramo desde 1971.
+            <p>A família Di Lorenzi, formada por profissionais que já atuavam na área contábil a mais de dezoito anos, se uniram a fim de constituir um escritório que viesse a atender as necessidades contábeis dos empresários e profissionais autônomos da cidade e região.</p>
+            <p>Com o passar do tempo, o Escritório Contábil Di Lorenzi cresceu devido à qualidade nos serviços, no atendimento e a confiabilidade depositada por seus clientes.</p>
+            <p>Temos um grupo de colaboradores formados por profissionais especializados em todas as áreas de atuação, aliando vários anos de experiência a jovens profissionais, formando uma equipe dinâmica e diferenciada no mercado.</p>
+            <p>São mais de 50 anos de experiência em serviços contábeis, lhe proporcionando a melhor assessoria e atendimento com preço justo.</p>
+            <div class="d-flex gap-4 mt-4">
+              <div>
+                <div class="fw-bold h3 mb-0">50+</div>
+                <small class="text-secondary">anos de atuação</small>
+              </div>
+              <div>
+                <div class="fw-bold h3 mb-0">360º</div>
+                <small class="text-secondary">assessoria completa</small>
+              </div>
+              <div>
+                <div class="fw-bold h3 mb-0">100%</div>
+                <small class="text-secondary">foco no cliente</small>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="ratio ratio-16x9 rounded-4 overflow-hidden shadow">
+              <img src="assets/fachada.webp" alt="">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section id="servicos" class="bg-light">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="section-title">Nossos serviços</h2>
+          <p class="section-subtitle">Tudo o que seu negócio precisa para estar em dia e crescer com segurança.</p>
+        </div>
+        <div class="row g-4">
+          <!-- 6 service cards -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card feature-card h-100 rounded-4">
+              <div class="card-body p-4">
+                <i class="bi bi-building-gear icon-2xl text-primary"></i>
+                <h5 class="mt-3">Abertura, alteração e encerramento</h5>
+                <p class="text-secondary mb-0">Constituição de empresas, MEI, autônomos e liberais, com orientação do melhor regime tributário.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card feature-card h-100 rounded-4">
+              <div class="card-body p-4">
+                <i class="bi bi-file-earmark-bar-graph icon-2xl text-primary"></i>
+                <h5 class="mt-3">Assessoria contábil</h5>
+                <p class="text-secondary mb-0">Escrituração contábil, demonstrações e relatórios gerenciais para decisões melhores.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card feature-card h-100 rounded-4">
+              <div class="card-body p-4">
+                <i class="bi bi-cash-coin icon-2xl text-primary"></i>
+                <h5 class="mt-3">Fiscal e tributária</h5>
+                <p class="text-secondary mb-0">Apuração de impostos, escrituração fiscal e orientações para conformidade e economia lícita.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card feature-card h-100 rounded-4">
+              <div class="card-body p-4">
+                <i class="bi bi-people icon-2xl text-primary"></i>
+                <h5 class="mt-3">Departamento pessoal</h5>
+                <p class="text-secondary mb-0">Folha de pagamento, admissões, rescisões e obrigações trabalhistas com eSocial.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card feature-card h-100 rounded-4">
+              <div class="card-body p-4">
+                <i class="bi bi-piggy-bank icon-2xl text-primary"></i>
+                <h5 class="mt-3">Planejamento tributário</h5>
+                <p class="text-secondary mb-0">Análise de cenários para redução de carga tributária dentro da lei.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card feature-card h-100 rounded-4">
+              <div class="card-body p-4">
+                <i class="bi bi-person-badge icon-2xl text-primary"></i>
+                <h5 class="mt-3">Previdenciária</h5>
+                <p class="text-secondary mb-0">Orientações e rotinas relacionadas à previdência e benefícios.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 text-center mt-5">
+            <a class="btn btn-whatsapp btn-lg" href="http://wa.me/12996329972" target="_blank" rel="noopener"><i class="bi bi-whatsapp me-2"></i>Falar no WhatsApp</a>
+        </div>
+    </section>
+
+    <!-- SOLUÇÕES / PACOTES -->
+    <section id="solucoes">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="section-title">Soluções sob medida</h2>
+          <p class="section-subtitle">Soluções pensados para cada fase do seu negócio.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 border-0 shadow-sm rounded-4">
+              <div class="card-body p-4">
+                <!-- <span class="badge text-bg-primary">MEI</span> -->
+                <h5 class="mt-2">Acessoria fiscal</h5>
+                <p class="text-secondary">Conformidade com legislações, orientação para evitar erros e proteção a saúde financeira do seu negócio.</p>
+                <ul class="list-unstyled small">
+                  <li><i class="bi bi-check2"></i> Escrituração fiscal e recolhimento de tributos</li>
+                  <li><i class="bi bi-check2"></i> Cumprimento das obrigações acessórias</li>
+                  <li><i class="bi bi-check2"></i> Assessoria fiscal para orientar e evitar irregularidades</li>
+                  <li><i class="bi bi-check2"></i> Correção de erros antes de ações fiscais</li>
+                  <li><i class="bi bi-check2"></i> Prevenção de autuações que prejudiquem a saúde financeira</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 border-0 shadow-sm rounded-4">
+              <div class="card-body p-4">
+                <!-- <span class="badge text-bg-warning">PME</span> -->
+                <h5 class="mt-2">Planejamento tributário</h5>
+                <p class="text-secondary">Redução da carga tributária, competitividade no mercado e escolha do regime mais vantajoso, sempre dentro da legalidade.</p>
+                <ul class="list-unstyled small">
+                  <li><i class="bi bi-check2"></i> Análise da melhor forma de tributação para o negócio</li>
+                  <li><i class="bi bi-check2"></i> Redução dos custos com tributos de forma legal</li>
+                  <li><i class="bi bi-check2"></i> Avaliação das particularidades da atividade e operação</li>
+                  <li><i class="bi bi-check2"></i> Definição do regime tributário mais vantajoso</li>
+                  <li><i class="bi bi-check2"></i> Serviço incluso sem custo adicional para os clientes</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 border-0 shadow-sm rounded-4">
+              <div class="card-body p-4">
+                <!-- <span class="badge text-bg-success">Consultivo</span> -->
+                <h5 class="mt-2">Assessoria em depto. pessoal</h5>
+                <p class="text-secondary">Segurança trabalhista, conformidade legal e prevenção de problemas futuros para sua empresa.</p>
+                <ul class="list-unstyled small">
+                    <li><i class="bi bi-check2"></i> Folha de pagamento de funcionários, sócios e autônomos</li>
+                    <li><i class="bi bi-check2"></i> Emissão de guias de contribuições e FGTS</li>
+                    <li><i class="bi bi-check2"></i> Cumprimento das obrigações acessórias</li>
+                    <li><i class="bi bi-check2"></i> Orientação para evitar irregularidades trabalhistas</li>
+                    <li><i class="bi bi-check2"></i> Correção preventiva para reduzir riscos legais</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SETORES ATENDIDOS -->
+    <section id="setores" class="bg-light">
+      <div class="container">
+        <div class="text-center mb-4">
+          <h2 class="section-title">Setores atendidos</h2>
+          <p class="section-subtitle">Comércio, serviços e indústria — atendemos uma ampla variedade de segmentos.</p>
+        </div>
+        <div class="row g-2 g-sm-3">
+          <!-- A sample of many sectors as chips -->
+          <div class="col-6 col-md-3"><div class="chip w-100 text-center">Açougue</div></div>
+          <div class="col-6 col-md-3"><div class="chip w-100 text-center">Autopeças</div></div>
+          <div class="col-6 col-md-3"><div class="chip w-100 text-center">Bares & Restaurantes</div></div>
+          <div class="col-6 col-md-3"><div class="chip w-100 text-center">Celulares</div></div>
+          <div class="col-6 col-md-3"><div class="chip w-100 text-center">Construção civil</div></div>
+          <div class="col-6 col-md-3"><div class="chip w-100 text-center">Farmácias</div></div>
+          <div class="col-6 col-md-3"><div class="chip w-100 text-center">Floricultura</div></div>
+          <div class="col-6 col-md-3"><div class="chip w-100 text-center">Informática</div></div>
+          <div class="col-6 col-md-3"><div class="chip w-100 text-center">Loja virtual</div></div>
+          <div class="col-6 col-md-3"><div class="chip w-100 text-center">Ótica</div></div>
+          <div class="col-6 col-md-3"><div class="chip w-100 text-center">Pet shop</div></div>
+          <div class="col-6 col-md-3"><div class="chip w-100 text-center">Supermercado</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-5">
+      <div class="container">
+        <div class="p-4 p-md-5 rounded-4 bg-primary text-white d-flex flex-column flex-lg-row align-items-center justify-content-between">
+          <div class="mb-3 mb-lg-0">
+            <h3 class="mb-1">Pronto para simplificar sua contabilidade?</h3>
+            <p class="mb-0 opacity-75">Faça um orçamento sem compromisso. Sua tranquilidade pode custar menos do que você imagina.</p>
+          </div>
+          <div class="d-flex gap-2">
+            <a class="btn btn-outline-light btn-lg" href="http://wa.me/12996329972" target="_blank" rel="noopener"><i class="bi bi-whatsapp me-2"></i>Falar no WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="py-5">
+    <div class="container">
+        <div class="row g-4">
+        <!-- Sobre / Logo -->
+        <div class="col-lg-4">
+            <div class="d-flex align-items-center gap-2 mb-2">
+            <i class="bi bi-calculator-fill"></i>
+            <strong>Di Lorenzi Contabilidade</strong>
+            </div>
+            <div class="small">© <span id="year"></span> Di Lorenzi Contabilidade. Todos os direitos reservados.</div>
+            <div class="small opacity-75">Feito com Bootstrap 5.</div>
+        </div>
+
+        <!-- Contato -->
+        <div class="col-lg-4">
+            <h6 class="fw-bold mb-2">Contato</h6>
+            <ul class="list-unstyled small mb-0">
+            <li><i class="bi bi-telephone me-2"></i>Tel: (12) 3153-1765</li>
+            <li><i class="bi bi-whatsapp me-2"></i>WhatsApp: (12) 99632-9972</li>
+            <li><i class="bi bi-envelope me-2"></i>E-mail: <a href="mailto:contato@dilorenzi.com">contato@dilorenzi.com</a></li>
+            <li><i class="bi bi-geo-alt me-2"></i>Rua Pascoal Del Mônaco, 101 - Vila Normandia, Lorena/SP • CEP 12602-540</li>
+            </ul>
+        </div>
+
+        <!-- Links / Redes Sociais -->
+        <div class="col-lg-4 text-lg-end">
+            <h6 class="fw-bold mb-2">Links</h6>
+            <div class="mb-2">
+            <a class="me-3" href="#sobre">Sobre</a>
+            <a class="me-3" href="#servicos">Serviços</a>
+            <a class="me-3" href="#solucoes">Soluções</a>
+            <a href="#setores">Soluções</a>
+            </div>
+            <div>
+            <a class="text-primary me-2" href="https://www.facebook.com/dilorenzicontabilidade" target="_blank" aria-label="Facebook"><i class="bi bi-facebook icon-xl"></i></a>
+            <a class="text-primary" href="https://www.instagram.com/dilorenzicontabilidade" target="_blank" aria-label="Instagram"><i class="bi bi-instagram icon-xl"></i></a>
+            </div>
+        </div>
+        </div>
+    </div>
+    </footer>
+
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <script>
+      // Set dynamic year
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
